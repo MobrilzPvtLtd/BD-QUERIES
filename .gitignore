@@ -1,0 +1,39 @@
+# OS
+.DS_Store
+**/.DS_Store
+
+# Antigravity runtime, sessions, caches, and heavy/reinstallable directories
+# (Everything stays intact locally via ~/.gemini/antigravity symlink)
+antigravity/conversations/
+antigravity/brain/
+antigravity/annotations/
+antigravity/presence/
+antigravity/log/
+antigravity/cli.log
+antigravity/cache/
+antigravity/crashes/
+antigravity/daemon/
+antigravity/persistent_terminals/
+antigravity/plugin_data/
+antigravity/sidecar_data/
+antigravity/chapter_titles/
+antigravity/knowledge/
+antigravity/installation_id
+antigravity/*.db
+antigravity/*.db-wal
+antigravity/*.db-shm
+antigravity/*.pb
+antigravity/*.pbtxt
+
+# Heavy / reinstallable tool & skill directories (documented in antigravity/README.md)
+antigravity/skills/
+antigravity/gsd-core/
+antigravity/gsd-file-manifest.json
+antigravity/mcp/
+antigravity/builtin/
+antigravity/bin/
+antigravity/scratch/
+antigravity/lib/
+
+# Keep secrets out of GitHub (contains 21st API key)
+antigravity/mcp_config.json
