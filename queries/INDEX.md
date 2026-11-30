@@ -1,12 +1,12 @@
 # BD Queries Index & Map
 
-Total tracked queries: **36**
+Total tracked queries: **37**
 
 ## Domain Map
 
 ```mermaid
 flowchart LR
-    ROOT["BD-QUERIES (36)"] --> ECOM["E-Commerce & Retail"]
+    ROOT["BD-QUERIES (37)"] --> ECOM["E-Commerce & Retail"]
     ROOT --> MOBILE["Mobile & Consumer Apps"]
     ROOT --> ENTERPRISE["CRM / LIMS / Internal OS"]
     ROOT --> WEB["Websites & Redesigns"]
@@ -27,6 +27,7 @@ flowchart LR
     MOBILE --> M9["Dealer Network Mobile App"]
     MOBILE --> M10["Elissian Wellness Booking"]
     MOBILE --> M11["Hurricane Preparedness"]
+    MOBILE --> M12["Varnika India Mobile App"]
     ENTERPRISE --> C1["Tratara Ltd Internal OS & CRM"]
     ENTERPRISE --> C2["Custom CRM Development"]
     ENTERPRISE --> C3["Custom LIMS Proposal"]
@@ -89,3 +90,4 @@ flowchart LR
 | 34 | LiveForeverLab.com | [LiveForeverLab.com/readme.md](LiveForeverLab.com/readme.md) | `5467b4a0` | 2026-10-30 | 3 |
 | 35 | VCG Printing website Redesign | [VCG-Printing-website-Redesign/readme.md](VCG-Printing-website-Redesign/readme.md) | `6e2236cb` | 2026-10-29 | 3 |
 | 36 | Kiran Raja Website & Automation | [Kiran-Raja-Website-Automation/readme.md](Kiran-Raja-Website-Automation/readme.md) | `9e38557c` | 2026-11-27 | 2 |
+| 37 | Varnika India Mobile App (`varnikaindia.com`) | [varnikaindia.com/readme.md](varnikaindia.com/readme.md) | `857e26c4` | 2026-11-30 | 2 |
