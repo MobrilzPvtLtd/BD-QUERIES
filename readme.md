@@ -171,3 +171,19 @@ BD-QUERIES/
 - **M (Mission):** Log the completed Homepage prototype in `queries/fairyland-fashion.com/readme.md` (`Version 1.3`) and update Section 12.3–12.4 of `fairyland_fashion_custom_apparel_brd_sow.md` without modifying the prototype repo.
 - **E (Execute):** Appended `Version 1.14` to `readme.md`, appended `Version 1.3` to `queries/fairyland-fashion.com/readme.md`, and updated Section 12.3–12.4 in `fairyland_fashion_custom_apparel_brd_sow.md`.
 - **T (Testing):** Confirmed all prior versions remain intact and the updated client email includes `https://fairyland-fashioncom.vercel.app` and the free sample prototype framing.
+
+### Version 1.15 (2026-11-30)
+- **I (Input):** Client inquiry for `https://wordsoflovegifts.com/` requesting Shopify theme backup, audit and migration of custom code (specifically `MyEasyMonogram` customization preview and legacy checkout/cart customizations) into the latest theme version, full pre-publish QA testing, adding missing SEO tags, and ASAP quote & availability; backed by live reverse-engineering of `https://wordsoflovegifts.com/` (Dawn v8.0.1, Theme ID `184683921708`).
+- **M (Mission):** Add `wordsoflovegifts.com` to `BD-QUERIES` with full reverse-engineering findings, feasibility & approach analysis, Graphify-style Mermaid system map, SOW/BRD/FRD/ERD/Wireframes, first-person user flows for all user types, text-and-arrow user stories (no icons), assumptions, success criteria, structured `Final Dependencies` table, platform & tech stack recommendation, parallel mid-level team timeline in days, clarifications/gaps, and a ready-to-send client email reply (without pitching a meeting).
+- **E (Execute):**
+  - Task 1: Append Version 1.15 to root `readme.md`, create `queries/wordsoflovegifts.com/readme.md` (Version 1.0), and save `wordsoflovegifts_home_screenshot.png` and `wordsoflovegifts_monogram_product_screenshot.png`.
+  - Task 2: Author `queries/wordsoflovegifts.com/wordsoflovegifts_shopify_theme_upgrade_brd_sow.md` covering all BA/technical deliverables and the ready-to-send client reply.
+  - Task 3: Register `wordsoflovegifts.com` in `queries/INDEX.md` (41 total queries).
+  - Task 4: Final verification of all files, links, and prompt requirements.
+- **T (Testing):** Confirm root `readme.md` preserves Versions 1.0–1.14, `queries/wordsoflovegifts.com/` files and screenshots are complete and valid, `queries/INDEX.md` resolves cleanly, and every prompt requirement is fulfilled.
+
+### Version 1.16 (2026-11-30)
+- **I (Input):** User-specified commercial updates for `wordsoflovegifts.com`: timeline updated to `5–7 working days` and cost updated to `$350`.
+- **M (Mission):** Update Sections 8 and 10 of `queries/wordsoflovegifts.com/wordsoflovegifts_shopify_theme_upgrade_brd_sow.md`, append `Version 1.1` to `queries/wordsoflovegifts.com/readme.md`, and append `Version 1.16` to root `readme.md`.
+- **E (Execute):** Updated `wordsoflovegifts_shopify_theme_upgrade_brd_sow.md` (Sections 8 & 10), `queries/wordsoflovegifts.com/readme.md` (Version 1.1), and root `readme.md` (Version 1.16).
+- **T (Testing):** Verified exact `5–7 working days` and `$350` figures in Sections 8 & 10 and confirmed all prior versions remain intact.

@@ -1,12 +1,12 @@
 # BD Queries Index & Map
 
-Total tracked queries: **40**
+Total tracked queries: **41**
 
 ## Domain Map
 
 ```mermaid
 flowchart LR
-    ROOT["BD-QUERIES (40)"] --> ECOM["E-Commerce & Retail"]
+    ROOT["BD-QUERIES (41)"] --> ECOM["E-Commerce & Retail"]
     ROOT --> MOBILE["Mobile & Consumer Apps"]
     ROOT --> ENTERPRISE["CRM / LIMS / Internal OS"]
     ROOT --> WEB["Websites & Redesigns"]
@@ -17,6 +17,7 @@ flowchart LR
     ECOM --> E4["DASKO JDM Direct"]
     ECOM --> E5["Apple Reseller: Shokan"]
     ECOM --> E6["fairyland-fashion.com (Custom Apparel & Dynamic Pricing)"]
+    ECOM --> E7["wordsoflovegifts.com (Shopify Dawn Upgrade & SEO)"]
     MOBILE --> M1["Mobile Dental App"]
     MOBILE --> M2["Smart Locker App"]
     MOBILE --> M3["Soil Infiltration App"]
@@ -97,3 +98,4 @@ flowchart LR
 | 38 | paulhamilton.com (WordPress Migration & Loan App) | [paulhamilton.com/readme.md](paulhamilton.com/readme.md) | `fa39f43b` | 2026-11-30 | 3 |
 | 39 | vacancyinsider.com (Recruitment Portal & Paid CV Search) | [vacancyinsider.com/readme.md](vacancyinsider.com/readme.md) | `85751983` | 2026-11-30 | 3 |
 | 40 | fairyland-fashion.com (Custom Apparel & Dynamic Pricing) | [fairyland-fashion.com/readme.md](fairyland-fashion.com/readme.md) | `331d65de` | 2026-11-30 | 5 |
+| 41 | wordsoflovegifts.com (Shopify Dawn Upgrade & SEO) | [wordsoflovegifts.com/readme.md](wordsoflovegifts.com/readme.md) | `0f90ed43` | 2026-11-30 | 4 |
