@@ -450,3 +450,74 @@ Kiran specifically asked *"whether any of them carry recurring monthly costs"*. 
 > **Amrita Singh**
 > Business Development Executive | Mobrilz Private Limited
 > Mob: +91-7827703220 | Web: www.mobrilz.com
+
+---
+
+## 14. Phase 1 Locked Scope (Post-Client Confirmation — 2026-11-30)
+
+### 14.1 Confirmed Client Decisions
+1. **Automation Engine:** Client already has a **self-hosted `n8n` setup**. Mobrilz will design, configure, and test the workflows directly inside the client's `n8n` instance (no `n8n` server provisioning needed).
+2. **Central Lead & Booking Tracker:** **Google Sheets** (simple, \$0/mo, zero CRM seat overhead). We will structure a clean multi-tab/column sheet (`Leads`, `Bookings`, `Status`, `Source`, `Notes`, `FollowUp_Stage`).
+3. **Follow-Up Channel:** **Automated Email Sequence** in Phase 1. **WhatsApp & SMS** are explicitly deferred to **Phase 2** (we will keep the `n8n` workflows modular so WhatsApp/SMS nodes can be plugged in later without rebuilding).
+
+### 14.2 Locked Phase 1 Deliverables & Cost
+- **Website (5–8 Pages):** Responsive, mobile-friendly design (WordPress for easy editing), up to 3 revision rounds, conversion-focused CTAs, lead capture forms, and basic on-page SEO.
+- **Booking:** Cal.com (free tier) or Calendly embedded with 2-way Google/Outlook Calendar sync + instant calendar invites.
+- **`n8n` Workflows (Built in Client's Self-Hosted `n8n`):**
+  - *Workflow A — Lead Capture:* Website form webhook -> normalize & deduplicate -> append/update row in **Google Sheets** -> instant acknowledgement email to lead -> instant alert email to owner.
+  - *Workflow B — Lead Follow-Up Sequence:* Automated email follow-up (e.g., +24h and +72h) if the lead's status in Google Sheets is not `Booked`.
+  - *Workflow C — Booking & Reminders:* Booking webhook -> update lead status to `Booked` in **Google Sheets** -> send confirmation + 24h & 1h pre-call reminder emails (and handle reschedule/cancel updates).
+- **Locked Package Rate (Phase 1):** **INR 40,000** (positioned cleanly within the quoted **INR 35,000 – INR 80,000** range, reflecting that `n8n` hosting is already in place, Google Sheets is used instead of a custom CRM, and WhatsApp/SMS is deferred to Phase 2).
+- **Timeline:** **3.5 to 4 weeks** from kickoff and access handover.
+- **Payment Terms:** **50% advance** on project kickoff, and **50% upon final automation testing** and before going for live launch.
+- **Recurring Costs for Client:** **\$0/month** to start (using client's existing self-hosted `n8n`, Google Sheets, Cal.com free tier, and Brevo/Resend/Zoho free email tier — only domain/hosting apply).
+
+### 14.3 Kickoff Inputs Required from Client
+1. **Project Brief & Content:** Niche/domain, page list (5–8 pages), brand logo/colors, and copy (or bullet points for us to draft).
+2. **Self-Hosted `n8n` Access:** Editor/Admin login or dedicated workspace on his `n8n` instance.
+3. **Google Workspace / Google Account:** Access to the target Google Sheet (or permission to create one) + Google Calendar for booking sync.
+4. **Email Sending Credentials:** SMTP / Brevo / Resend API key + DNS access (if SPF/DKIM setup is needed for his sending domain).
+5. **Hosting & Domain:** Existing Hostinger/VPS credentials for staging and live deployment.
+
+---
+
+## 15. Next Client Email Reply (Ready to Send — Scope & Quote Confirmation)
+
+> **Subject:** RE: Reminder: Website Redesign/Upgrade/Design || Kiran Raja
+>
+> Hi Kiran,
+>
+> Thank you for confirming those details — that keeps the setup clean, fast, and cost-effective.
+>
+> Based on your inputs, here is the locked **Phase 1 Scope & Package** for your first pipeline website:
+>
+> **1. Phase 1 Scope Summary**
+> - **Website (5–8 Pages):** Responsive, mobile-friendly design (WordPress for easy editing), up to 3 revision rounds, conversion-focused CTAs, lead capture forms, and basic on-page SEO.
+> - **Lead Management (Google Sheets):** Automated lead capture from all website forms into a structured **Google Sheet** (with deduplication, lead source, timestamps, and status tracking).
+> - **Consultation Booking:** Embedded **Cal.com** (or Calendly) booking system with 2-way Google/Outlook Calendar sync, automatic calendar invites, and reschedule/cancel links.
+> - **n8n Email Automation (on your self-hosted n8n):**
+>   - Instant acknowledgement email to new leads + instant alert email to you.
+>   - Automated email follow-up sequence (e.g., +24h / +72h) for leads who haven't booked yet (automatically stops once booked).
+>   - Booking confirmation + automated 24-hour and 1-hour pre-call reminder emails.
+>   - *Note:* We will structure the `n8n` workflows modularly so **WhatsApp/SMS** can be plugged in seamlessly in Phase 2 whenever you are ready.
+>
+> **2. Recurring Monthly Cost**
+> - With your existing self-hosted `n8n`, **Google Sheets**, **Cal.com** free tier, and a starter transactional email service (Brevo/Resend/SMTP), your **recurring software cost is \$0/month** (aside from your domain & hosting).
+>
+> **3. Final Package Rate, Timeline & Payment Terms**
+> - **Package Rate:** **INR 40,000** (since your `n8n` server is already set up, Google Sheets keeps CRM simple, and WhatsApp/SMS is planned for Phase 2).
+> - **Timeline:** **3.5 to 4 weeks** from kickoff and access handover.
+> - **Payment Terms:** **50% advance** on project kickoff, and **50% upon final automation testing** and before going for live launch.
+> - **Post-Launch Support:** 15 days of post-launch bug and automation monitoring included.
+>
+> **Next Steps to Kick Off:**
+> If you are good with this scope and quote, please share:
+> 1. The project name/domain, branding/logo, and brief content for the 5–8 pages.
+> 2. Access to your self-hosted `n8n` instance, Google account (for Sheets & Calendar sync), and hosting/domain details.
+>
+> Once received, we will share the kickoff invoice and begin right away.
+>
+> Best regards,
+> **Amrita Singh**
+> Business Development Executive | Mobrilz Private Limited
+> Mob: +91-7827703220 | Web: www.mobrilz.com

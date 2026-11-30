@@ -41,3 +41,15 @@ Client also requested:
 - **M (Mission):** Update Section 11 (Commercial & Pricing Strategy Note) and Section 13 (Recommended Client Email Reply) in `kiran_raja_website_automation_brd_sow.md` with the revised package rate, timeline, and payment terms.
 - **E (Execute):** Edited `kiran_raja_website_automation_brd_sow.md` and appended Version 1.1 to `readme.md`.
 - **T (Testing):** Confirmed updated pricing, timeline, and 50/50 payment terms in `kiran_raja_website_automation_brd_sow.md`.
+
+### Version 1.2 (2026-11-30)
+- **I (Input):** Client reply confirming: (1) existing self-hosted `n8n` setup, (2) `Google Sheets` for lead management, (3) `Automated email sequence` for Phase 1 (WhatsApp/SMS deferred to Phase 2).
+- **M (Mission):** Document the locked Phase 1 scope, modular n8n workflow plan, finalized quote (`INR 40,000`), kickoff checklist, and next ready-to-send client email reply in `kiran_raja_website_automation_brd_sow.md`.
+- **E (Execute):** Appended Sections 14 and 15 to `kiran_raja_website_automation_brd_sow.md` and added Version 1.2 to `readme.md`.
+- **T (Testing):** Verify all client confirmations, Phase 1 vs Phase 2 boundaries, and email reply are accurate and complete.
+
+### Version 1.3 (2026-11-30)
+- **I (Input):** User specification locking Phase 1 website platform to `WordPress for easy editing`.
+- **M (Mission):** Update Sections 14.2 and 15 in `kiran_raja_website_automation_brd_sow.md` to lock WordPress as the Phase 1 platform.
+- **E (Execute):** Edited `kiran_raja_website_automation_brd_sow.md` and appended Version 1.3 to `readme.md`.
+- **T (Testing):** Confirmed WordPress-only specification in both Phase 1 scope and client email reply.

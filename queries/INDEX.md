@@ -1,12 +1,12 @@
 # BD Queries Index & Map
 
-Total tracked queries: **37**
+Total tracked queries: **40**
 
 ## Domain Map
 
 ```mermaid
 flowchart LR
-    ROOT["BD-QUERIES (37)"] --> ECOM["E-Commerce & Retail"]
+    ROOT["BD-QUERIES (40)"] --> ECOM["E-Commerce & Retail"]
     ROOT --> MOBILE["Mobile & Consumer Apps"]
     ROOT --> ENTERPRISE["CRM / LIMS / Internal OS"]
     ROOT --> WEB["Websites & Redesigns"]
@@ -16,6 +16,7 @@ flowchart LR
     ECOM --> E3["Prestashop Mobile App"]
     ECOM --> E4["DASKO JDM Direct"]
     ECOM --> E5["Apple Reseller: Shokan"]
+    ECOM --> E6["fairyland-fashion.com (Custom Apparel & Dynamic Pricing)"]
     MOBILE --> M1["Mobile Dental App"]
     MOBILE --> M2["Smart Locker App"]
     MOBILE --> M3["Soil Infiltration App"]
@@ -44,6 +45,8 @@ flowchart LR
     WEB --> W7["lyfeconcierge.com"]
     WEB --> W8["Aotearoa Ethnic Communities Trust"]
     WEB --> W9["Kiran Raja Website & Automation"]
+    WEB --> W10["paulhamilton.com (WordPress + Loan App)"]
+    WEB --> W11["vacancyinsider.com (Recruitment & Paid CV Search)"]
     AI_FIN --> A1["Accounting Software Email Summary"]
     AI_FIN --> A2["Private AI Accounting App"]
     AI_FIN --> A3["Ask Chef Brian AI"]
@@ -91,3 +94,6 @@ flowchart LR
 | 35 | VCG Printing website Redesign | [VCG-Printing-website-Redesign/readme.md](VCG-Printing-website-Redesign/readme.md) | `6e2236cb` | 2026-10-29 | 3 |
 | 36 | Kiran Raja Website & Automation | [Kiran-Raja-Website-Automation/readme.md](Kiran-Raja-Website-Automation/readme.md) | `9e38557c` | 2026-11-27 | 2 |
 | 37 | Varnika India Mobile App (`varnikaindia.com`) | [varnikaindia.com/readme.md](varnikaindia.com/readme.md) | `857e26c4` | 2026-11-30 | 2 |
+| 38 | paulhamilton.com (WordPress Migration & Loan App) | [paulhamilton.com/readme.md](paulhamilton.com/readme.md) | `fa39f43b` | 2026-11-30 | 3 |
+| 39 | vacancyinsider.com (Recruitment Portal & Paid CV Search) | [vacancyinsider.com/readme.md](vacancyinsider.com/readme.md) | `85751983` | 2026-11-30 | 3 |
+| 40 | fairyland-fashion.com (Custom Apparel & Dynamic Pricing) | [fairyland-fashion.com/readme.md](fairyland-fashion.com/readme.md) | `331d65de` | 2026-11-30 | 5 |
