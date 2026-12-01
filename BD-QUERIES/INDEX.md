@@ -1,16 +1,17 @@
 # BD Queries Index & Map
 
-Total tracked queries: **55**
+Total tracked queries: **56** *(last synced: `2026-12-01` — see root [readme.md](../readme.md))*
 
-## Domain Map
+## Domain Map (Graphify Topology)
 
 ```mermaid
 flowchart LR
-    ROOT["BD-QUERIES (55)"] --> ECOM["E-Commerce & Retail"]
-    ROOT --> MOBILE["Mobile & Consumer Apps"]
-    ROOT --> ENTERPRISE["CRM / LIMS / Internal OS"]
-    ROOT --> WEB["Websites & Redesigns"]
-    ROOT --> AI_FIN["AI / Accounting / Audio / Automation"]
+    MASTER["../readme.md (Master Map)"] --> ROOT["BD-QUERIES (56)"]
+    ROOT --> ECOM["E-Commerce & Retail (9)"]
+    ROOT --> MOBILE["Mobile & Consumer Apps (18)"]
+    ROOT --> ENTERPRISE["CRM / LIMS / Internal OS (11)"]
+    ROOT --> WEB["Websites & Redesigns (12)"]
+    ROOT --> AI_FIN["AI / Accounting / Audio / Automation (6)"]
     ECOM --> E1["AI E-Commerce Assistant"]
     ECOM --> E2["Hardwood Flooring Ecommerce"]
     ECOM --> E3["Prestashop Mobile App"]
@@ -23,7 +24,7 @@ flowchart LR
     MOBILE --> M1["Mobile Dental App"]
     MOBILE --> M2["Smart Locker App"]
     MOBILE --> M3["Soil Infiltration App"]
-    MOBILE --> M4["MEP Maintenance App"]
+    MOBILE --> M4["MEP Maintenance App [Email Sent 2026-12-01]"]
     MOBILE --> M5["Daily Memo App"]
     MOBILE --> M6["Bird Quiz App"]
     MOBILE --> M7["Super-App"]
@@ -31,7 +32,7 @@ flowchart LR
     MOBILE --> M9["Dealer Network Mobile App"]
     MOBILE --> M10["Elissian Wellness Booking"]
     MOBILE --> M11["Hurricane Preparedness"]
-    MOBILE --> M12["Varnika India Mobile App"]
+    MOBILE --> M12["Varnika India Mobile App [Updated 2026-12-01]"]
     MOBILE --> M13["ImageNation Festival App"]
     MOBILE --> M14["A Mobile App For Business (David)"]
     MOBILE --> M15["Android Receipt Generation App"]
@@ -60,12 +61,23 @@ flowchart LR
     WEB --> W9["Kiran Raja Website & Automation"]
     WEB --> W10["aaviza.com"]
     WEB --> W11["Website Redesign Meeting Prep"]
+    WEB --> W12["paulhamilton.com (WP Dev->Hostinger) [Updated 2026-12-01]"]
     AI_FIN --> A1["Accounting Software Email Summary"]
     AI_FIN --> A2["Private AI Accounting App"]
     AI_FIN --> A3["Ask Chef Brian AI"]
     AI_FIN --> A4["Digital Audio Course Production"]
     AI_FIN --> A5["OmniPublish Engine Proposal"]
     AI_FIN --> A6["AutoCAD Impression Replacement"]
+    M12 -.->|"Multi-Branch Booking & POS Pattern"| M10
+    M12 -.->|"INR Static-to-Live Booking & Alerts"| W9
+    M12 -.->|"Phase 2 Catalog & Store Commerce"| E1
+    M4 -.->|"Property Maintenance & Flutter+Laravel"| M8
+    M4 -.->|"Arabic RTL & GCC Turnkey Structure"| E1
+    M4 -.->|"Two-Stage Booking & Payment Pattern"| M10
+    M4 -.->|"Laravel 13+Livewire & Mobrilz Docs"| C8
+    W12 -.->|"Advisory Lead & Automation Pattern"| W9
+    W12 -.->|"Real Estate Portal & Calculators"| C4
+    W12 -.->|"US Personal Brand Site Pattern"| W4
 ```
 
 ## Query Directory
@@ -84,7 +96,7 @@ flowchart LR
 | 10 | Elissian Wellness Booking Platform Proposal | [Elissian-Wellness-Booking-Platform-Proposal/readme.md](Elissian-Wellness-Booking-Platform-Proposal/readme.md) | `dcab6cd2` | 2026-11-23 | 3 |
 | 11 | Custom LIMS Development Proposal And Execution Plan | [Custom-LIMS-Development-Proposal-And-Execution-Plan/readme.md](Custom-LIMS-Development-Proposal-And-Execution-Plan/readme.md) | `8243ac4a` | 2026-11-21 | 19 |
 | 12 | Hurricane | [Hurricane/readme.md](Hurricane/readme.md) | `4481fdf9` | 2026-11-20 | 5 |
-| 13 | MEP Maintenance App Analysis | [MEP-Maintenance-App-Analysis/readme.md](MEP-Maintenance-App-Analysis/readme.md) | `09e8c190` | 2026-11-20 | 5 |
+| 13 | MEP Maintenance App Analysis | [MEP-Maintenance-App-Analysis/readme.md](MEP-Maintenance-App-Analysis/readme.md) | `09e8c190` | 2026-12-01 | 6 |
 | 14 | Aotearoa Ethnic Communities Trust | [Aotearoa-Ethnic-Communities-Trust/readme.md](Aotearoa-Ethnic-Communities-Trust/readme.md) | `d7147f26` | 2026-11-19 | 4 |
 | 15 | Custom CRM Development | [Custom-CRM-Development/readme.md](Custom-CRM-Development/readme.md) | `c39aa23a` | 2026-11-18 | 3 |
 | 16 | PortalREU App Redesign And Features | [PortalREU-App-Redesign-And-Features/readme.md](PortalREU-App-Redesign-And-Features/readme.md) | `ddc40c34` | 2026-11-18 | 3 |
@@ -108,7 +120,7 @@ flowchart LR
 | 34 | LiveForeverLab.com | [LiveForeverLab.com/readme.md](LiveForeverLab.com/readme.md) | `5467b4a0` | 2026-10-30 | 3 |
 | 35 | VCG Printing website Redesign | [VCG-Printing-website-Redesign/readme.md](VCG-Printing-website-Redesign/readme.md) | `6e2236cb` | 2026-10-29 | 3 |
 | 36 | Kiran Raja Website & Automation | [Kiran-Raja-Website-Automation/readme.md](Kiran-Raja-Website-Automation/readme.md) | `9e38557c` | 2026-11-27 | 2 |
-| 37 | Varnika India Mobile App (`varnikaindia.com`) | [varnikaindia.com/readme.md](varnikaindia.com/readme.md) | `857e26c4` | 2026-11-30 | 2 |
+| 37 | Varnika India Mobile App (`varnikaindia.com`) | [varnikaindia.com/readme.md](varnikaindia.com/readme.md) | `857e26c4` | 2026-12-01 | 2 |
 | 38 | fairyland-fashion.com | [fairyland-fashion.com/readme.md](fairyland-fashion.com/readme.md) | `331d65de` | 2026-11-30 | 5 |
 | 39 | vacancyinsider.com | [vacancyinsider.com/readme.md](vacancyinsider.com/readme.md) | `85751983` | 2026-11-30 | 4 |
 | 40 | wordsoflovegifts.com | [wordsoflovegifts.com/readme.md](wordsoflovegifts.com/readme.md) | `0f90ed43` | 2026-11-30 | 4 |
@@ -127,3 +139,4 @@ flowchart LR
 | 53 | Website Redesign Meeting Preparation | [Website-Redesign-Meeting-Prep/readme.md](Website-Redesign-Meeting-Prep/readme.md) | `2b2bbffe` | 2026-11-30 | 2 |
 | 54 | Training Administration App Proposal | [Training-Administration-App-Proposal/readme.md](Training-Administration-App-Proposal/readme.md) | `196ba81b` | 2026-11-30 | 2 |
 | 55 | Employment Application App Development | [Employment-Application-App/readme.md](Employment-Application-App/readme.md) | `336341f7` | 2026-11-30 | 2 |
+| 56 | Paul Hamilton (`paulhamilton.com`) | [paulhamilton.com/readme.md](paulhamilton.com/readme.md) | `5eb16fec` | 2026-12-01 | 3 |
