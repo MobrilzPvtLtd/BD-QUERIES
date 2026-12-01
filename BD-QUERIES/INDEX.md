@@ -1,17 +1,18 @@
 # BD Queries Index & Map
 
-Total tracked queries: **57** *(last synced: `2026-12-01` — see root [readme.md](../readme.md))*
+Total tracked queries: **64** *(63 active + 1 triaged/rejected; last synced: `2026-12-01` — see root [readme.md](../readme.md))*
 
 ## Domain Map (Graphify Topology)
 
 ```mermaid
 flowchart LR
-    MASTER["../readme.md (Master Map)"] --> ROOT["BD-QUERIES (57)"]
-    ROOT --> ECOM["E-Commerce & Retail (9)"]
-    ROOT --> MOBILE["Mobile & Consumer Apps (19)"]
-    ROOT --> ENTERPRISE["CRM / LIMS / Internal OS (11)"]
-    ROOT --> WEB["Websites & Redesigns (12)"]
+    MASTER["../readme.md (Master Map)"] --> ROOT["BD-QUERIES (64)"]
+    ROOT --> ECOM["E-Commerce & Retail (10)"]
+    ROOT --> MOBILE["Mobile & Consumer Apps (22)"]
+    ROOT --> ENTERPRISE["CRM / LIMS / Internal OS (12)"]
+    ROOT --> WEB["Websites & Redesigns (13)"]
     ROOT --> AI_FIN["AI / Accounting / Audio / Automation (6)"]
+    ROOT --> TRIAGED["Triaged / Non-Viable Leads (1)"]
     ECOM --> E1["AI E-Commerce Assistant"]
     ECOM --> E2["Hardwood Flooring Ecommerce"]
     ECOM --> E3["Prestashop Mobile App"]
@@ -21,6 +22,7 @@ flowchart LR
     ECOM --> E7["wordsoflovegifts.com"]
     ECOM --> E8["ao.com Clone"]
     ECOM --> E9["Shopware Relaunch & Cleanup"]
+    ECOM --> E10["ehouse.as -> MerchHouse (Magento/TronLogo/Proof-First) [New 2026-12-01]"]
     MOBILE --> M1["Mobile Dental App"]
     MOBILE --> M2["Smart Locker App"]
     MOBILE --> M3["Soil Infiltration App"]
@@ -40,6 +42,9 @@ flowchart LR
     MOBILE --> M17["Cajun Classic Cars App"]
     MOBILE --> M18["Employment Application App"]
     MOBILE --> M19["WestwoodWay Food Delivery App [Email Sent 2026-12-01]"]
+    MOBILE --> M20["fishswirlguideservice.com (FISH INTEL PWA + Store Apps) [Reply Ready 2026-12-01]"]
+    MOBILE --> M21["Anisha AI Voice Mobile App (Flutter + Realtime AI + IAP) [Reply Ready 2026-12-01]"]
+    MOBILE --> M22["yukdeposu.com (Flutter Android+iOS + Supabase Logistics) [Reply Ready 2026-12-01]"]
     ENTERPRISE --> C1["Tratara Ltd Internal OS & CRM"]
     ENTERPRISE --> C2["Custom CRM Development"]
     ENTERPRISE --> C3["Custom LIMS Proposal"]
@@ -51,6 +56,7 @@ flowchart LR
     ENTERPRISE --> C9["aurea-plan.com"]
     ENTERPRISE --> C10["Training Administration App"]
     ENTERPRISE --> C11["Mobrilz Project Proposal Gen"]
+    ENTERPRISE --> C12["propmela.in (PropMela Real Estate SaaS & CRM) [Reply Ready 2026-12-01]"]
     WEB --> W1["VCG Printing Redesign"]
     WEB --> W2["LiveForeverLab.com"]
     WEB --> W3["iblc.com"]
@@ -63,12 +69,14 @@ flowchart LR
     WEB --> W10["aaviza.com"]
     WEB --> W11["Website Redesign Meeting Prep"]
     WEB --> W12["paulhamilton.com (WP Dev->Hostinger) [Updated 2026-12-01]"]
+    WEB --> W13["thedroneguynetwork.com (WP Dual-Brand + Cal/Tally/Pixieset/Rexby) [Reply Ready 2026-12-01]"]
     AI_FIN --> A1["Accounting Software Email Summary"]
     AI_FIN --> A2["Private AI Accounting App"]
     AI_FIN --> A3["Ask Chef Brian AI"]
     AI_FIN --> A4["Digital Audio Course Production"]
     AI_FIN --> A5["OmniPublish Engine Proposal"]
     AI_FIN --> A6["AutoCAD Impression Replacement"]
+    TRIAGED --> T1["Starfire-Industries-AI [Rejected/Satirical 2026-12-01]"]
     M12 -.->|"Multi-Branch Booking & POS Pattern"| M10
     M12 -.->|"INR Static-to-Live Booking & Alerts"| W9
     M12 -.->|"Phase 2 Catalog & Store Commerce"| E1
@@ -84,6 +92,45 @@ flowchart LR
     M19 -.->|"Live GPS Dispatch & Stripe Connect"| M4
     M19 -.->|"Flutter + Laravel 13 Phased Build"| M12
     M19 -.->|"Multi-Tenant Merchant Catalog"| E1
+    W13 -.->|"Wix/Legacy-to-WP & Email DNS Safety"| W12
+    W13 -.->|"WP + Cal.com & Form Automation"| W9
+    W13 -.->|"Fixed-Price WP Personal Brand"| W4
+    W13 -.->|"ANZ WP Accessibility & Redesign"| W8
+    E10 -.->|"Legacy EU E-Commerce & Catalog Sync"| E9
+    E10 -.->|"Large-Catalog Search & EU Fulfillment"| E8
+    E10 -.->|"Legacy PHP Web-First vs. App ROI"| E3
+    E10 -.->|"Multi-Currency / Multi-Lang Catalog"| E1
+    E10 -.->|"B2B Inquiry-to-Invoice Workflow"| E4
+    E10 -.->|"Live Audit & M365 DNS Safety"| W13
+    M20 -.->|"NOAA/NWS Weather & Coastal Safety"| M11
+    M20 -.->|"Subscription Billing & GPS Trips"| M16
+    M20 -.->|"Offline SQLite Field Sync"| M3
+    M20 -.->|"Offline Mobile & Store Portfolio"| M5
+    M20 -.->|"Species ID & Outdoor App"| M6
+    M20 -.->|"Background GPS & Flutter+Laravel"| M19
+    M20 -.->|"TrueWeb/Mobrilz & Subdomain DNS"| W13
+    C12 -.->|"Real Estate Portal & CRM Import"| C4
+    C12 -.->|"Custom CRM & RBAC"| C2
+    C12 -.->|"Tenant/Owner App & Flutter+Laravel"| M8
+    C12 -.->|"Internal OS Workflows"| C1
+    C12 -.->|"Site Upgrade + CRM Consolidation"| C5
+    C12 -.->|"Real Estate EMI & Cutover"| W12
+    C12 -.->|"Multi-Tenant SaaS Isolation"| E1
+    T1 -.->|"Outbound BD Pattern (iphoneappdevelopers)"| W13
+    T1 -.->|"BD Qualification Standards"| C11
+    M21 -.->|"Realtime LLM OPEX & Context Caching"| E1
+    M21 -.->|"Voice AI Synthesis & Audio Workflows"| A4
+    M21 -.->|"Consumer AI Assistant Mobile Pattern"| A3
+    M21 -.->|"Push Reminders & Store Portfolio Links"| M5
+    M21 -.->|"Recurring Mobile Subscriptions"| M16
+    M21 -.->|"RevenueCat IAP & Laravel 13 Admin"| M20
+    M21 -.->|"Phased Flutter + Laravel 13 Packaging"| M12
+    M22 -.->|"Live GPS Dispatch & Flutter"| M19
+    M22 -.->|"Field Dispatch & Parallel Sizing"| M4
+    M22 -.->|"Web-to-Mobile App Conversion"| E3
+    M22 -.->|"AI Assistant Key & Routing"| E1
+    M22 -.->|"Parcel Handover Verification"| M2
+    M22 -.->|"B2B Network Mobile App"| M9
 ```
 
 ## Query Directory
@@ -147,3 +194,10 @@ flowchart LR
 | 55 | Employment Application App Development | [Employment-Application-App/readme.md](Employment-Application-App/readme.md) | `336341f7` | 2026-11-30 | 2 |
 | 56 | Paul Hamilton (`paulhamilton.com`) | [paulhamilton.com/readme.md](paulhamilton.com/readme.md) | `5eb16fec` | 2026-12-01 | 3 |
 | 57 | WestwoodWay Food Delivery App | [WestwoodWay-Food-Delivery-App/readme.md](WestwoodWay-Food-Delivery-App/readme.md) | `a8e6199c` | 2026-12-01 | 2 |
+| 58 | The Drone Guy Network (`thedroneguynetwork.com`) | [thedroneguynetwork.com/readme.md](thedroneguynetwork.com/readme.md) | `09f531e4` | 2026-12-01 | 4 |
+| 59 | ehouse.as -> MerchHouse (`merchhouse.eu`) | [ehouse.as/readme.md](ehouse.as/readme.md) | `31f6c045` | 2026-12-01 | 3 |
+| 60 | FISH INTEL (`fishswirlguideservice.com`) | [fishswirlguideservice.com/readme.md](fishswirlguideservice.com/readme.md) | `fc3b7146` | 2026-12-01 | 2 |
+| 61 | PropMela (`propmela.in`) — Real Estate SaaS & CRM | [propmela.in/readme.md](propmela.in/readme.md) | `5970ffe1` | 2026-12-01 | 4 |
+| 62 | Starfire Industries AI (`Rejected / Satirical`) | [Starfire-Industries-AI/readme.md](Starfire-Industries-AI/readme.md) | `e10afcea` | 2026-12-01 | 2 |
+| 63 | Anisha AI Voice Mobile App (Android & iOS) | [Anisha-AI-Voice-Mobile-App/readme.md](Anisha-AI-Voice-Mobile-App/readme.md) | `1f0953b0` | 2026-12-01 | 2 |
+| 64 | Yük Deposu (`yukdeposu.com`) — Logistics Mobile Apps | [yukdeposu.com/readme.md](yukdeposu.com/readme.md) | `b2596e17` | 2026-12-01 | 4 |
