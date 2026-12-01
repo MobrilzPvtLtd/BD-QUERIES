@@ -1,14 +1,14 @@
 # BD Queries Index & Map
 
-Total tracked queries: **56** *(last synced: `2026-12-01` — see root [readme.md](../readme.md))*
+Total tracked queries: **57** *(last synced: `2026-12-01` — see root [readme.md](../readme.md))*
 
 ## Domain Map (Graphify Topology)
 
 ```mermaid
 flowchart LR
-    MASTER["../readme.md (Master Map)"] --> ROOT["BD-QUERIES (56)"]
+    MASTER["../readme.md (Master Map)"] --> ROOT["BD-QUERIES (57)"]
     ROOT --> ECOM["E-Commerce & Retail (9)"]
-    ROOT --> MOBILE["Mobile & Consumer Apps (18)"]
+    ROOT --> MOBILE["Mobile & Consumer Apps (19)"]
     ROOT --> ENTERPRISE["CRM / LIMS / Internal OS (11)"]
     ROOT --> WEB["Websites & Redesigns (12)"]
     ROOT --> AI_FIN["AI / Accounting / Audio / Automation (6)"]
@@ -39,6 +39,7 @@ flowchart LR
     MOBILE --> M16["Moto-Vlogging Subscription App"]
     MOBILE --> M17["Cajun Classic Cars App"]
     MOBILE --> M18["Employment Application App"]
+    MOBILE --> M19["WestwoodWay Food Delivery App [Email Sent 2026-12-01]"]
     ENTERPRISE --> C1["Tratara Ltd Internal OS & CRM"]
     ENTERPRISE --> C2["Custom CRM Development"]
     ENTERPRISE --> C3["Custom LIMS Proposal"]
@@ -78,6 +79,11 @@ flowchart LR
     W12 -.->|"Advisory Lead & Automation Pattern"| W9
     W12 -.->|"Real Estate Portal & Calculators"| C4
     W12 -.->|"US Personal Brand Site Pattern"| W4
+    M19 -.->|"Multi-Sided Delivery Marketplace"| M7
+    M19 -.->|"Restaurant Menu & Ordering Flow"| C9
+    M19 -.->|"Live GPS Dispatch & Stripe Connect"| M4
+    M19 -.->|"Flutter + Laravel 13 Phased Build"| M12
+    M19 -.->|"Multi-Tenant Merchant Catalog"| E1
 ```
 
 ## Query Directory
@@ -140,3 +146,4 @@ flowchart LR
 | 54 | Training Administration App Proposal | [Training-Administration-App-Proposal/readme.md](Training-Administration-App-Proposal/readme.md) | `196ba81b` | 2026-11-30 | 2 |
 | 55 | Employment Application App Development | [Employment-Application-App/readme.md](Employment-Application-App/readme.md) | `336341f7` | 2026-11-30 | 2 |
 | 56 | Paul Hamilton (`paulhamilton.com`) | [paulhamilton.com/readme.md](paulhamilton.com/readme.md) | `5eb16fec` | 2026-12-01 | 3 |
+| 57 | WestwoodWay Food Delivery App | [WestwoodWay-Food-Delivery-App/readme.md](WestwoodWay-Food-Delivery-App/readme.md) | `a8e6199c` | 2026-12-01 | 2 |

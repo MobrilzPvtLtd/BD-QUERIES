@@ -13,12 +13,12 @@
 ```mermaid
 flowchart TD
     ROOT["KRUTKARSHPERSONAL/ (Synced 2026-12-01)"] --> README["readme.md (Master Map, AI Rules & Daily Version Log)"]
-    ROOT --> BD["BD-QUERIES/ (56 Tracked Leads)"]
+    ROOT --> BD["BD-QUERIES/ (57 Tracked Leads)"]
     ROOT --> CONV["CONVERSATIONS/ (17 Categorized AI Threads)"]
     ROOT --> AGY["antigravity/ (Portable Runtime, MCP Schemas, Hooks & Logs)"]
 
     BD --> BD_IDX["BD-QUERIES/INDEX.md (Domain Graphify Map)"]
-    BD --> BD_ITEM["<query-name>/ (paulhamilton.com, varnikaindia.com & MEP-Maintenance-App-Analysis updated 2026-12-01)"]
+    BD --> BD_ITEM["<query-name>/ (WestwoodWay-Food-Delivery-App [Email Sent 2026-12-01]; paulhamilton.com, varnikaindia.com & MEP-Maintenance-App-Analysis updated 2026-12-01)"]
 
     CONV --> CONV_IDX["CONVERSATIONS/INDEX.md (Category Graphify Map)"]
     CONV --> C1["Client-Projects-Delivery/ (12 — SHUIDI-Prototype updated 2026-12-01)"]
@@ -39,7 +39,7 @@ flowchart TD
 KRUTKARSHPERSONAL/
 ├── readme.md                                 # Master Map, AI Operating Manual, Commands, & Version History
 ├── BD-QUERIES/                               # All Business Development queries, RFPs, BRDs, SOWs, proposals
-│   ├── INDEX.md                              # Domain Graphify map & directory of all BD queries (56)
+│   ├── INDEX.md                              # Domain Graphify map & directory of all BD queries (57)
 │   └── <query-name>/                         # Dedicated folder per BD query
 │       ├── readme.md                         # Append-only versioned plan & I-M-E-T history
 │       ├── conversation_transcript.md        # Exported conversation history (when archived)
@@ -375,3 +375,23 @@ Every AI session operating in `KRUTKARSHPERSONAL` **MUST** obey these commands i
   - Updated [`BD-QUERIES/INDEX.md`](BD-QUERIES/INDEX.md) Graphify node `M4` to `[Email Sent 2026-12-01]`.
   - Recorded persistent summary in OmniRoute memory (`mep-creativescec-2026-12-01-email-sent`) and appended `Version 2.7` to root [`readme.md`](readme.md) (Main Task Always).
 - **T (Testing):** Verified all prior versions (`Version 1.0`–`Version 2.6` in root `readme.md`, `Version 1.0`–`Version 1.2` in MEP `readme.md`) remain intact, Mermaid fences are balanced, all relative links resolve, and OmniRoute memory persisted cleanly.
+
+### Version 2.8 (2026-12-01)
+- **I (Input):** Client email thread for **WestwoodWay** (`a8e6199c-0079-452c-8c02-90207a6b2501`) requesting best pricing for a Google Play Store (Android) food delivery app launching UK-wide as a multi-restaurant marketplace with full standard delivery features; repository cross-check (`BD-QUERIES/` & `CONVERSATIONS/`); live web verification (`WestwoodWay`, `westwoodway.co.uk`, `westwoodway.com`, UK FSA FHRS, Natasha's Law / 14 allergens, Stripe Connect UK).
+- **M (Mission):** Confirm relevance (new BD lead `#57`, no existing live consumer site, cross-linked to `Super-App`, `aurea-plan.com`, `MEP-Maintenance-App-Analysis`, `varnikaindia.com`, `AI-E-Commerce-Assistant-Proposal-Planning`), create `BD-QUERIES/WestwoodWay-Food-Delivery-App/`, deliver the complete BA/SOW/BRD/FRD/ERD/Wireframe/5-User-Flow/Dependency/Tech/Timeline/Clarification/Client-Reply specification, and synchronize `BD-QUERIES/INDEX.md` and root `readme.md`.
+- **E (Execute):**
+  - Task 1: Created [`BD-QUERIES/WestwoodWay-Food-Delivery-App/readme.md`](BD-QUERIES/WestwoodWay-Food-Delivery-App/readme.md) (`Version 1.0`).
+  - Task 2: Authored [`BD-QUERIES/WestwoodWay-Food-Delivery-App/westwoodway_food_delivery_brd_sow.md`](BD-QUERIES/WestwoodWay-Food-Delivery-App/westwoodway_food_delivery_brd_sow.md) covering feasibility & UK contradictions, Graphify topology, BRD/SOW/FRD, ERD, ASCII wireframes, all 5 user types (first-person flows, icon-free arrow flowcharts, assumptions/success criteria, `Final Dependencies` tables), Flutter + Laravel 13/Livewire vs. Next/Node comparison, parallel mid-level timeline (`58–65` working days Track A self-delivery vs. `78–90` working days Track B own rider fleet), clarifications, and ready-to-send client reply (no meeting pitch).
+  - Task 3: Updated [`BD-QUERIES/INDEX.md`](BD-QUERIES/INDEX.md) (`57` queries, `MOBILE (19)`, `M19` Graphify node + cross-links, row `#57`).
+  - Task 4: Updated Section 1 Master Map and appended `Version 2.8` to root [`readme.md`](readme.md) (Main Task Always).
+- **T (Testing):** Verified all prior versions in root `readme.md` (`Version 1.0`–`Version 2.7`) remain intact, all relative links resolve on disk, Mermaid code blocks are balanced, arrow flowcharts contain zero icons, and `git status` confirms only intended updates.
+
+### Version 2.9 (2026-12-01)
+- **I (Input):** User confirmation to lock and mark the WestwoodWay discovery/clarification email as being sent (`"Okay update all readme and grpahify files accoridngly, I am going to send this email to tyhe client"`).
+- **M (Mission):** Persist the client-sent state for [`BD-QUERIES/WestwoodWay-Food-Delivery-App/`](BD-QUERIES/WestwoodWay-Food-Delivery-App/readme.md) across the BRD/SOW spec, folder `readme.md`, `BD-QUERIES/INDEX.md` Graphify map, and root `readme.md`.
+- **E (Execute):**
+  - Appended Section 11 (Client Dispatch Status) to [`BD-QUERIES/WestwoodWay-Food-Delivery-App/westwoodway_food_delivery_brd_sow.md`](BD-QUERIES/WestwoodWay-Food-Delivery-App/westwoodway_food_delivery_brd_sow.md).
+  - Appended `Version 1.1` to [`BD-QUERIES/WestwoodWay-Food-Delivery-App/readme.md`](BD-QUERIES/WestwoodWay-Food-Delivery-App/readme.md).
+  - Updated [`BD-QUERIES/INDEX.md`](BD-QUERIES/INDEX.md) Graphify node `M19` to `[Email Sent 2026-12-01]`.
+  - Updated Section 1 Master Map and appended `Version 2.9` to root [`readme.md`](readme.md) (Main Task Always).
+- **T (Testing):** Verified all prior versions (`Version 1.0`–`Version 2.8` in root `readme.md`, `Version 1.0` in WestwoodWay `readme.md`) remain intact, Mermaid fences are balanced, all relative links resolve on disk, and `git diff --stat` confirms only intended updates.
